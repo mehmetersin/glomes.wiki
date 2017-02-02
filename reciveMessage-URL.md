@@ -1,0 +1,1 @@
+192.168.36.73:8080/Glomes/fb/recieveMessage?messageid=123&messageText=merhaba&senderId=123&recipientId=12234
