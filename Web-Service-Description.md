@@ -1,3 +1,3 @@
 receiveMessage ( messageId,messageText,senderId,recipientId);
 
-sendTextMessage(recipientId,text)
+sendTextMessage(recipientId,text,senderId)
