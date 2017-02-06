@@ -1,1 +1,1 @@
-https://graph.facebook.com/v2.6/1080808128713900?fields=first_name,last_name,profile_pic,locale,timezone,gender&access_token=EAATR8PZA5WGEBAOZC4s5ZBk0V0JBQiq3LNmwBTFnCVIAUBFsaJkpM32UXjNrfeLIISV6j4PXq30OCaUIFsOBfTeqFRtm4gGjbEcw3yrQOcUJpnI1p4f6BZCgGDrji1yD9Se7jWCdCZBfzHSjxirgMZCPDvt9zEvUWtZA86p2vl5HAZDZD
+https://graph.facebook.com/v2.6/1080808128713900?fields=first_name,last_name,profile_pic,locale,timezone,gender&access_token=page_token
