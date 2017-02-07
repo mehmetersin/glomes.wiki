@@ -10,4 +10,6 @@ GB’nin Facebook Messenger üzerinden kurumsal hizmet vermek isteyen müşteril
 
 •	Messenger toolset’i hizmet için konfigüre edebilecek (carrousel özellikleri, chatbot)
 
+Devinim ile konuş
+
 
